@@ -8,91 +8,27 @@ font-family:Arial,Helvetica,sans-serif;
 
 }
 
-/* ==========================
-   HERO
-========================== */
+.hero{
 
-.hero {
+padding:100px 20px;
 
-    background: url("../images/hero-banner.jpg") center center/cover no-repeat;
-
-    min-height: 650px;
-
-    position: relative;
-
-    display: flex;
-
-    align-items: center;
-
-}
-
-.hero-overlay{
-    width:100%;
-    min-height:700px;
-    background:rgba(8,15,30,.55);
-
-    display:flex;
-
-    align-items:flex-end;
-
-    padding-bottom:110px;
-}
-
-.hero-content{
-    padding-top:300px;
-}
-
-.hero-subtitle{
-    margin-bottom:30px;
-}
-
-.hero-description{
-    margin-bottom:40px;
-}
-
-.input-group{
-    margin-top:20px;
-}
-
-.hero .btn{
-    margin-top:30px;
-}
-
-.hero-logo{
-
-    width:180px;
-
-    max-width:80%;
+text-align:center;
 
 }
 
 .hero h1{
 
-    color:white;
+font-size:60px;
+
+font-weight:bold;
 
 }
 
 .hero p{
 
-    color:#d5d5d5;
+font-size:22px;
 
-}
-
-.hero .form-control{
-
-    border-radius:40px;
-
-    padding:18px;
-
-}
-
-.hero .btn{
-
-    border-radius:40px;
-
-    padding:12px 30px;
-
-}
+color:#94a3b8;
 
 }
 
