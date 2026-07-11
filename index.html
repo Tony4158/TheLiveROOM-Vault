@@ -3,57 +3,79 @@
 
 <head>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>TheLiveROOM Vault</title>
+    <title>TheLiveROOM Vault</title>
 
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-<link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="assets/css/style.css">
 
 </head>
 
 <body>
 
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
 
 <div class="container">
 
-<a class="navbar-brand fw-bold" href="#">
-🎵 TheLiveROOM Vault
+<a class="navbar-brand fw-bold" href="index.html">
+
+<img src="assets/images/logo.png"
+height="42"
+alt="TheLiveROOM">
+
 </a>
 
 <button class="navbar-toggler"
 type="button"
 data-bs-toggle="collapse"
-data-bs-target="#menu">
+data-bs-target="#navbar">
 
 <span class="navbar-toggler-icon"></span>
 
 </button>
 
-<div class="collapse navbar-collapse" id="menu">
+<div class="collapse navbar-collapse" id="navbar">
 
 <ul class="navbar-nav ms-auto">
 
 <li class="nav-item">
-<a class="nav-link active" href="#">Home</a>
+<a class="nav-link active" href="index.html">Home</a>
 </li>
 
 <li class="nav-item">
-<a class="nav-link" href="browse.html">Browse</a>
+<a class="nav-link" href="browse.html">Browse Music</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Collections</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">New Releases</a>
 </li>
 
 <li class="nav-item">
 <a class="nav-link" href="cart.html">
-Cart
-<span class="badge bg-warning text-dark">0</span>
-</a>
-</li>
 
-<li class="nav-item">
-<a class="nav-link" href="about.html">About</a>
+<i class="bi bi-cart-fill"></i>
+
+Cart
+
+<span class="badge bg-warning text-dark">
+
+0
+
+</span>
+
+</a>
+
 </li>
 
 </ul>
@@ -64,54 +86,141 @@ Cart
 
 </nav>
 
+<!-- ================= HERO ================= -->
+
 <section class="hero">
+
+<div class="hero-overlay">
 
 <div class="container text-center">
 
-<h1>
-
-TheLiveROOM Vault
-
-</h1>
-
-<p>
+<p class="hero-subtitle">
 
 Your Ultimate Digital Music Collection
 
 </p>
 
+<h1>
+
+Browse Thousands of DJ Tracks
+
+</h1>
+
+<p class="hero-description">
+
+Search MP3 & FLAC collections from Remix Services and many more.
+
+</p>
+
+<div class="row justify-content-center mt-2">
+
+<div class="col-lg-8">
+
+<div class="input-group input-group-lg">
+
+<span class="input-group-text">
+
+<i class="bi bi-search"></i>
+
+</span>
+
 <input
+
 type="text"
-class="form-control form-control-lg searchbox"
-placeholder="Search Artists, Songs or Albums...">
+
+class="form-control"
+
+placeholder="Search Artist, Song, Album or Collection...">
+
+</div>
+
+</div>
+
+</div>
+
+<div class="mt-5">
+
+<a href="browse.html"
+
+class="btn btn-warning btn-lg px-5 me-3">
+
+Browse Music
+
+</a>
+
+<a href="#collections"
+
+class="btn btn-outline-light btn-lg px-5">
+
+Featured Collections
+
+</a>
+
+</div>
+
+</div>
 
 </div>
 
 </section>
 
-<section class="container mt-5">
 
-<h2 class="mb-4">
+
+<!-- ================= FEATURED ================= -->
+
+<section class="collections py-5" id="collections">
+
+<div class="container">
+
+<div class="d-flex justify-content-between align-items-center mb-5">
+
+<h2 class="section-title">
 
 Featured Collections
 
 </h2>
 
-<div class="row">
+<a href="browse.html"
 
-<div class="col-md-3">
+class="btn btn-warning">
 
-<div class="card vault-card">
+View All
 
-<div class="card-body">
+</a>
 
-<h4>DJ City</h4>
+</div>
 
-<p>Professional DJ Music</p>
+<div class="row g-4">
+
+<!-- Ultimix -->
+
+<div class="col-lg-3 col-md-6">
+
+<div class="collection-card">
+
+<img src="assets/images/ultimix.jpg"
+
+class="img-fluid"
+
+alt="Ultimix">
+
+<div class="collection-info">
+
+<h4>
+
+Ultimix
+
+</h4>
+
+<p>
+
+Professional DJ Music
+
+</p>
 
 <button class="btn btn-warning w-100">
 
-Browse
+Browse Collection
 
 </button>
 
@@ -121,19 +230,35 @@ Browse
 
 </div>
 
-<div class="col-md-3">
+<!-- Funkymix -->
 
-<div class="card vault-card">
+<div class="col-lg-3 col-md-6">
 
-<div class="card-body">
+<div class="collection-card">
 
-<h4>Promo Only</h4>
+<img src="assets/images/funkymix.jpg"
 
-<p>Latest Releases</p>
+class="img-fluid"
+
+alt="Funkymix">
+
+<div class="collection-info">
+
+<h4>
+
+Funkymix
+
+</h4>
+
+<p>
+
+Dance & Club Music
+
+</p>
 
 <button class="btn btn-warning w-100">
 
-Browse
+Browse Collection
 
 </button>
 
@@ -142,63 +267,3 @@ Browse
 </div>
 
 </div>
-
-<div class="col-md-3">
-
-<div class="card vault-card">
-
-<div class="card-body">
-
-<h4>Remix Services</h4>
-
-<p>Premium DJ Remixes</p>
-
-<button class="btn btn-warning w-100">
-
-Browse
-
-</button>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="col-md-3">
-
-<div class="card vault-card">
-
-<div class="card-body">
-
-<h4>Now That's...</h4>
-
-<p>Classic Collections</p>
-
-<button class="btn btn-warning w-100">
-
-Browse
-
-</button>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<footer class="text-center mt-5 p-4">
-
-© 2026 TheLiveROOM Vault
-
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
-
-</body>
-
-</html>

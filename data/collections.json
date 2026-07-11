@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Ultimix",
+    "description": "The Source for Professional DJs",
+    "image": "assets/images/ultimix.jpg",
+    "songCount": 7842,
+    "link": "browse.html?collection=ultimix"
+  },
+  {
+    "name": "Funkymix",
+    "description": "Dance • Club • Remix",
+    "image": "assets/images/funkymix.jpg",
+    "songCount": 6215,
+    "link": "browse.html?collection=funkymix"
+  },
+  {
+    "name": "Promo Only",
+    "description": "Latest Hits",
+    "image": "assets/images/promoonly.jpg",
+    "songCount": 4189,
+    "link": "browse.html?collection=promoonly"
+  },
+  {
+    "name": "Remix Services",
+    "description": "Premium DJ Remixes",
+    "image": "assets/images/remixservices.jpg",
+    "songCount": 2114,
+    "link": "browse.html?collection=remixservices"
+  }
+]
