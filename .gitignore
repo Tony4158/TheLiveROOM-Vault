@@ -1,0 +1,58 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Supabase local state and function secrets
+supabase/.temp/
+supabase/.branches/
+supabase/functions/.env
+.dev.vars
+
+# Private music-library snapshots and exports
+Audio DB*.html
+**/Audio DB*.html
+private/
+backups/
+*.backup
+*.bak
+
+# Audio and delivery files must stay in Google Drive
+*.mp3
+*.flac
+*.wav
+*.aiff
+*.m4a
+*.aac
+*.zip
+*.rar
+*.7z
+
+# Private download mappings and local exports
+*download-overrides*.json
+*private-download*.json
+*drive-mapping*.json
+
+# Dependencies and build output
+node_modules/
+tools/node_modules/
+dist/
+build/
+.cache/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

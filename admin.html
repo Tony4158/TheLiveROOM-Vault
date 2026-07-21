@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-admin-protected="true" class="admin-auth-pending">
 
 <head>
 
@@ -12,6 +12,14 @@
     <title>
         TheLiveROOM Vault Admin V3
     </title>
+
+    <style>
+        html.admin-auth-pending body {
+            visibility: hidden;
+        }
+    </style>
+
+    <script src="assets/js/admin-auth.js"></script>
 
 
     <link
@@ -107,13 +115,34 @@
         </div>
 
 
-        <a
-            href="browse.html"
-            class="btn btn-outline-light">
+        <div class="d-flex flex-wrap gap-2">
 
-            View Store
+            <a
+                href="browse.html"
+                class="btn btn-outline-light">
 
-        </a>
+                View Store
+
+            </a>
+
+            <a
+                href="admin-orders.html"
+                class="btn btn-outline-warning">
+
+                Manage Orders
+
+            </a>
+
+            <button
+                type="button"
+                class="btn btn-warning"
+                data-admin-logout>
+
+                Logout
+
+            </button>
+
+        </div>
 
 
     </div>

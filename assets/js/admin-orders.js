@@ -1,18 +1,5 @@
 "use strict";
 
-// Protect admin dashboard
-
-if (
-    typeof checkAdminSession === "function"
-    &&
-    !checkAdminSession()
-) {
-
-    window.location.href =
-        "admin-login.html";
-
-}
-
 const ORDER_STORAGE_KEY =
     "vaultOrders";
 
