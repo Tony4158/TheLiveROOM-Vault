@@ -1,0 +1,1 @@
+window.addEventListener('scroll',()=>{const n=document.querySelector('.glass-nav');n.style.background=window.scrollY>60?'rgba(0,0,0,.85)':'rgba(0,0,0,.35)';});

@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1">
+
+    <title>
+        Checkout | TheLiveROOM Vault
+    </title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="assets/css/style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+
+    <div class="container">
+
+        <a
+            class="navbar-brand"
+            href="index.html">
+
+            <img
+                src="assets/images/logo.png"
+                alt="TheLiveROOM Vault"
+                style="height:55px;">
+
+        </a>
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+            aria-controls="menu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div
+            class="collapse navbar-collapse"
+            id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="index.html">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="browse.html">
+
+                        Browse Music
+
+                    </a>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="cart.html">
+
+                        Cart
+
+                        <span
+                            class="badge bg-warning text-dark cart-count"
+                            data-cart-count>
+
+                            0
+
+                        </span>
+
+                    </a>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link active"
+                        href="checkout.html">
+
+                        Checkout
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- PAGE TITLE -->
+
+<section class="container mt-5">
+
+    <div class="text-center">
+
+        <h2>
+            Checkout
+        </h2>
+
+        <p class="text-muted">
+
+            Review your order and provide your customer details.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- EMPTY CART NOTICE -->
+
+<section
+    id="emptyCheckout"
+    class="container mt-4 d-none">
+
+    <div class="alert alert-warning text-center">
+
+        <h4 class="alert-heading">
+            Your cart is empty
+        </h4>
+
+        <p class="mb-3">
+
+            Add tracks to your cart before continuing to checkout.
+
+        </p>
+
+        <a
+            href="browse.html"
+            class="btn btn-warning">
+
+            Browse Music
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- CHECKOUT CONTENT -->
+
+<main
+    id="checkoutContent"
+    class="container mt-4">
+
+    <div class="row g-4">
+
+        <!-- CUSTOMER FORM -->
+
+        <div class="col-lg-7">
+
+            <div class="card bg-dark text-light border-secondary shadow">
+
+                <div class="card-body p-4">
+
+                    <h4 class="mb-4">
+                        Customer Information
+                    </h4>
+
+                    <form
+                        id="checkoutForm"
+                        novalidate>
+
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+
+                                <label
+                                    for="firstName"
+                                    class="form-label">
+
+                                    First Name
+
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="firstName"
+                                    class="form-control"
+                                    autocomplete="given-name"
+                                    required>
+
+                                <div class="invalid-feedback">
+
+                                    Please enter your first name.
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="col-md-6">
+
+                                <label
+                                    for="lastName"
+                                    class="form-label">
+
+                                    Last Name
+
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="lastName"
+                                    class="form-control"
+                                    autocomplete="family-name"
+                                    required>
+
+                                <div class="invalid-feedback">
+
+                                    Please enter your last name.
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="col-md-6">
+
+                                <label
+                                    for="email"
+                                    class="form-label">
+
+                                    Email Address
+
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    class="form-control"
+                                    autocomplete="email"
+                                    required>
+
+                                <div class="invalid-feedback">
+
+                                    Please enter a valid email address.
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="col-md-6">
+
+                                <label
+                                    for="phone"
+                                    class="form-label">
+
+                                    Contact Number
+
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    class="form-control"
+                                    autocomplete="tel"
+                                    placeholder="09XXXXXXXXX"
+                                    required>
+
+                                <div class="invalid-feedback">
+
+                                    Please enter your contact number.
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="col-12">
+
+                                <label
+                                    for="djName"
+                                    class="form-label">
+
+                                    DJ or Business Name
+
+                                    <span class="text-muted">
+                                        (Optional)
+                                    </span>
+
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="djName"
+                                    class="form-control">
+
+                            </div>
+
+
+                            <div class="col-12">
+
+                                <label
+                                    for="paymentMethod"
+                                    class="form-label">
+
+                                    Payment Method
+
+                                </label>
+
+                                <select
+                                    id="paymentMethod"
+                                    class="form-select"
+                                    required>
+
+                                    <option value="">
+                                        Select payment method
+                                    </option>
+
+                                    <option value="GCash">
+                                        GCash
+                                    </option>
+
+                                    <option value="Maya">
+                                        Maya
+                                    </option>
+
+                                    <option value="Bank Transfer">
+                                        Bank Transfer
+                                    </option>
+
+                                    <option value="Manual Payment">
+                                        Manual Payment
+                                    </option>
+
+                                </select>
+
+                                <div class="invalid-feedback">
+
+                                    Please select a payment method.
+
+                                </div>
+
+                            </div>
+
+
+                            <div class="col-12">
+
+                                <label
+                                    for="notes"
+                                    class="form-label">
+
+                                    Order Notes
+
+                                    <span class="text-muted">
+                                        (Optional)
+                                    </span>
+
+                                </label>
+
+                                <textarea
+                                    id="notes"
+                                    class="form-control"
+                                    rows="4"
+                                    placeholder="Add any special instructions here."></textarea>
+
+                            </div>
+
+
+                            <div class="col-12">
+
+                                <div class="form-check">
+
+                                    <input
+                                        type="checkbox"
+                                        id="termsAgreement"
+                                        class="form-check-input"
+                                        required>
+
+                                    <label
+                                        for="termsAgreement"
+                                        class="form-check-label">
+
+                                        I confirm that the information provided is correct.
+
+                                    </label>
+
+                                    <div class="invalid-feedback">
+
+                                        Please confirm before placing your order.
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div
+                            id="checkoutError"
+                            class="alert alert-danger mt-4 d-none"
+                            role="alert">
+
+                        </div>
+
+
+                        <div class="d-flex flex-wrap gap-3 mt-4">
+
+                            <a
+                                href="cart.html"
+                                class="btn btn-outline-light">
+
+                                Back to Cart
+
+                            </a>
+
+                            <button
+                                type="submit"
+                                id="placeOrderButton"
+                                class="btn btn-warning">
+
+                                Place Order
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ORDER SUMMARY -->
+
+        <div class="col-lg-5">
+
+            <div class="card bg-dark text-light border-secondary shadow">
+
+                <div class="card-body p-4">
+
+                    <h4 class="mb-4">
+                        Order Summary
+                    </h4>
+
+                    <div
+                        id="checkoutItems"
+                        class="checkout-items">
+
+                    </div>
+
+                    <hr class="border-secondary">
+
+                    <div class="d-flex justify-content-between mb-2">
+
+                        <span>
+                            Tracks
+                        </span>
+
+                        <span id="checkoutTrackCount">
+                            0
+                        </span>
+
+                    </div>
+
+                    <div class="d-flex justify-content-between">
+
+                        <strong>
+                            Total
+                        </strong>
+
+                        <strong
+                            id="checkoutTotal"
+                            class="text-warning fs-4">
+
+                            ₱0
+
+                        </strong>
+
+                    </div>
+
+                    <p class="small text-muted mt-4 mb-0">
+
+                        Digital music files will be prepared after the order and payment are verified.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+<!-- SUCCESS MESSAGE -->
+
+<section
+    id="orderSuccess"
+    class="container mt-5 d-none">
+
+    <div class="card bg-dark text-light border-warning shadow">
+
+        <div class="card-body text-center p-5">
+
+            <h2 class="text-warning mb-3">
+
+                Order Submitted
+
+            </h2>
+
+            <p class="lead">
+
+                Thank you for ordering from TheLiveROOM Vault.
+
+            </p>
+
+            <p>
+
+                Your order number is:
+
+            </p>
+
+            <h4
+                id="successOrderNumber"
+                class="text-warning">
+
+            </h4>
+
+            <p class="text-muted mt-3">
+
+                Keep this order number for your records.
+
+            </p>
+
+            <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
+
+                <a
+                    href="browse.html"
+                    class="btn btn-warning">
+
+                    Continue Browsing
+
+                </a>
+
+                <a
+                    href="index.html"
+                    class="btn btn-outline-light">
+
+                    Return Home
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="text-center mt-5 p-4">
+
+    <div class="container">
+
+        <p class="mb-1">
+
+            © 2026 TheLiveROOM Vault
+
+        </p>
+
+        <small>
+
+            Professional DJ Music Library
+
+        </small>
+
+    </div>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="assets/js/checkout.js"></script>
+
+</body>
+
+</html>

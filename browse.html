@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1">
+
+    <title>
+        Browse Music | TheLiveROOM Vault
+    </title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="assets/css/style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+
+    <div class="container">
+
+        <a
+            class="navbar-brand"
+            href="index.html">
+
+            <img
+                src="assets/images/logo.png"
+                alt="TheLiveROOM Vault"
+                style="height:55px;">
+
+        </a>
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+            aria-controls="menu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div
+            class="collapse navbar-collapse"
+            id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="index.html">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link active"
+                        href="browse.html">
+
+                        Browse Music
+
+                    </a>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="index.html#collections">
+
+                        Collections
+
+                    </a>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="cart.html">
+
+                        Cart
+
+                        <span class="badge bg-warning text-dark">
+                            0
+                        </span>
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- HEADER AND STATISTICS -->
+
+<section class="container mt-5">
+
+    <div class="text-center">
+
+        <h2 class="fw-bold">
+            TheLiveROOM Vault
+        </h2>
+
+        <p class="text-muted mb-4">
+
+            Browse thousands of professional DJ tracks.
+
+        </p>
+
+        <div class="row text-center g-3 mb-4">
+
+            <div class="col-md-4">
+
+                <div class="card shadow-sm border-0">
+
+                    <div class="card-body">
+
+                        <h3
+                            id="songCount"
+                            class="fw-bold text-warning">
+
+                            0
+
+                        </h3>
+
+                        <small class="text-muted">
+                            Songs
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card shadow-sm border-0">
+
+                    <div class="card-body">
+
+                        <h3
+                            id="artistCount"
+                            class="fw-bold text-warning">
+
+                            0
+
+                        </h3>
+
+                        <small class="text-muted">
+                            Artists
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card shadow-sm border-0">
+
+                    <div class="card-body">
+
+                        <h3
+                            id="packCount"
+                            class="fw-bold text-warning">
+
+                            0
+
+                        </h3>
+
+                        <small class="text-muted">
+                            Packs
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SEARCH AND FILTERS -->
+
+<section class="container mt-4">
+
+    <div class="row g-3">
+
+        <div class="col-md-6">
+
+            <input
+                type="search"
+                id="searchBox"
+                class="form-control"
+                placeholder="Search Artist, Song, Remix, Collection or Pack..."
+                autocomplete="off">
+
+        </div>
+
+        <div class="col-md-3">
+
+            <select
+                id="collectionFilter"
+                class="form-select"
+                aria-label="Filter by collection">
+
+                <option value="">
+                    All Collections
+                </option>
+
+            </select>
+
+        </div>
+
+        <div class="col-md-3">
+
+            <select
+                id="packFilter"
+                class="form-select"
+                aria-label="Filter by pack"
+                disabled>
+
+                <option value="">
+                    Select a collection first
+                </option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MUSIC LIBRARY -->
+
+<section class="container mt-5">
+
+    <div class="row g-4 align-items-start">
+
+        <!-- SIDEBAR -->
+
+        <aside class="col-lg-3">
+
+    <div class="browse-sidebar-stack">
+
+            <!-- COLLECTIONS -->
+
+            <div class="card vault-card collection-sidebar">
+
+                <div class="card-header bg-dark text-white">
+
+                    <h5 class="mb-0">
+                        Collections
+                    </h5>
+
+                </div>
+
+                <div
+                    id="collectionSidebar"
+                    class="list-group list-group-flush">
+
+                    <div class="p-3 text-muted">
+
+                        Loading collections...
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PACKS -->
+
+            <div
+                id="packPanel"
+                class="card vault-card mt-4">
+
+                <div class="card-header bg-dark text-white">
+
+                    <h5
+                        id="packPanelTitle"
+                        class="mb-0">
+
+                        Packs
+
+                    </h5>
+
+                </div>
+
+                <div
+                    id="packSidebar"
+                    class="list-group list-group-flush"
+                    style="max-height:45vh; overflow-y:auto;">
+
+                    <div class="p-3 text-muted">
+
+                        Select a collection to view its packs.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+</aside>
+
+
+        <!-- MUSIC TABLE -->
+
+        <div class="col-lg-9">
+
+            <div
+                class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+
+                <small
+                    id="resultsSummary"
+                    class="text-muted">
+
+                    Loading tracks...
+
+                </small>
+
+                <button
+                    type="button"
+                    id="clearFilters"
+                    class="btn btn-outline-light btn-sm">
+
+                    Clear Filters
+
+                </button>
+
+            </div>
+
+            <div class="table-responsive">
+
+                <table
+                    class="table table-dark table-hover align-middle mb-0">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>Artist</th>
+
+                            <th>Title</th>
+
+                            <th>Collection</th>
+
+                            <th>Pack</th>
+
+                            <th>Format</th>
+
+                            <th>Price</th>
+
+                            <th></th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody id="musicLibrary">
+
+                        <tr>
+
+                            <td
+                                colspan="7"
+                                class="text-center py-4 text-muted">
+
+                                Loading music catalog...
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <div class="text-center mt-4">
+
+                <button
+                    type="button"
+                    class="btn btn-outline-warning"
+                    id="loadMore"
+                    hidden>
+
+                    Load More
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="text-center mt-5 p-4">
+
+    <div class="container">
+
+        <p class="mb-1">
+
+            © 2026 TheLiveROOM Vault
+
+        </p>
+
+        <small>
+
+            MP3 ₱30 | FLAC ₱50 | Remix Services ₱60
+
+        </small>
+
+    </div>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="assets/js/download-rules.js"></script>
+
+<script src="assets/js/cart.js"></script>
+
+<script src="assets/js/browse.js"></script>
+
+</body>
+
+</html>

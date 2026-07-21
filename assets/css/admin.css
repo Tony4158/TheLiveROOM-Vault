@@ -1,0 +1,90 @@
+const data =
+    await response.json();
+
+
+
+let songs = [];
+
+
+
+if(Array.isArray(data)){
+
+
+    songs = data;
+
+
+}
+
+else if(Array.isArray(data.songs)){
+
+
+    songs = data.songs;
+
+
+}
+
+else if(Array.isArray(data.tracks)){
+
+
+    songs = data.tracks;
+
+
+}
+
+else if(Array.isArray(data.items)){
+
+
+    songs = data.items;
+
+
+}
+
+else {
+
+
+    console.error(
+        "Unknown songs.json structure:",
+        data
+    );
+
+
+    return;
+
+
+}
+
+
+
+
+
+
+packSongs = songs.filter(song => {
+
+
+
+    const songPack =
+
+        song.packName ||
+
+        song.pack ||
+
+        "";
+
+
+
+    return (
+
+        songPack === pack
+
+        ||
+
+        songPack.includes(pack)
+
+        ||
+
+        pack.includes(songPack)
+
+    );
+
+
+});

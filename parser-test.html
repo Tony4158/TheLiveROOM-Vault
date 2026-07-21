@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Parser Test</title>
+
+</head>
+
+<body>
+
+<input
+type="file"
+id="file">
+
+<button onclick="testParser()">
+
+Parse
+
+</button>
+
+<pre id="output"></pre>
+
+<script src="assets/js/importv2/parser.js"></script>
+
+<script>
+
+async function testParser(){
+
+    const file =
+        document.getElementById("file").files[0];
+
+    const html =
+        await file.text();
+
+    const parser =
+        new SnapParser(html);
+
+    const result =
+        parser.parse();
+
+    document
+        .getElementById("output")
+        .textContent =
+        result.substring(0,1000);
+
+}
+
+</script>
+
+</body>
+
+</html>

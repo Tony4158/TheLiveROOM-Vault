@@ -3,201 +3,403 @@
 
 <head>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta charset="UTF-8">
 
-<title>TheLiveROOM Vault</title>
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1">
 
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>
+        TheLiveROOM Vault
+    </title>
 
-<link rel="stylesheet" href="assets/css/style.css">
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link
+        rel="stylesheet"
+        href="assets/css/style.css">
 
 </head>
 
 <body>
 
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
 
-<div class="container">
+<!-- NAVIGATION -->
 
-<a class="navbar-brand fw-bold" href="#">
-🎵 TheLiveROOM Vault
-</a>
+<nav class="navbar navbar-expand-lg fixed-top glass-nav">
 
-<button class="navbar-toggler"
-type="button"
-data-bs-toggle="collapse"
-data-bs-target="#menu">
+    <div class="container">
 
-<span class="navbar-toggler-icon"></span>
+        <a
+            class="navbar-brand"
+            href="index.html">
 
-</button>
+            <img
+                src="assets/images/logo.png"
+                height="60"
+                alt="TheLiveROOM Vault">
 
-<div class="collapse navbar-collapse" id="menu">
+        </a>
 
-<ul class="navbar-nav ms-auto">
 
-<li class="nav-item">
-<a class="nav-link active" href="#">Home</a>
-</li>
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+            aria-controls="menu"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
 
-<li class="nav-item">
-<a class="nav-link" href="browse.html">Browse</a>
-</li>
+            <span class="navbar-toggler-icon"></span>
 
-<li class="nav-item">
-<a class="nav-link" href="cart.html">
-Cart
-<span class="badge bg-warning text-dark">0</span>
-</a>
-</li>
+        </button>
 
-<li class="nav-item">
-<a class="nav-link" href="about.html">About</a>
-</li>
 
-</ul>
+        <div
+            class="collapse navbar-collapse"
+            id="menu">
 
-</div>
+            <ul class="navbar-nav ms-auto">
 
-</div>
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link active"
+                        href="index.html">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="browse.html">
+
+                        Browse Music
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="#libraries">
+
+                        Libraries
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="cart.html">
+
+                        Cart
+
+                        <span
+                            class="badge bg-warning text-dark cart-count"
+                            data-cart-count>
+
+                            0
+
+                        </span>
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
 
 </nav>
 
-<section class="hero">
 
-<div class="container text-center">
+<!-- HERO BANNER -->
 
-<h1>
+<header class="hero">
 
-TheLiveROOM Vault
+    <div class="overlay"></div>
 
-</h1>
 
-<p>
+    <div class="container hero-content text-center">
 
-Your Ultimate Digital Music Collection
+        <!-- Positioned above the title already printed in the banner -->
 
-</p>
+        <h5 class="hero-kicker text-uppercase">
 
-<input
-type="text"
-class="form-control form-control-lg searchbox"
-placeholder="Search Artists, Songs or Albums...">
+            Professional DJ Music Library
 
-</div>
+        </h5>
+
+
+        <!-- Positioned below the banner's built-in
+             "Your Premier DJ Pool" text -->
+
+        <div class="hero-library-panel">
+
+            <div class="hero-stats">
+
+                <span>
+                    46,272 Tracks
+                </span>
+
+                <span>
+                    19,788 Artists
+                </span>
+
+                <span>
+                    2,470 Packs
+                </span>
+
+                <span>
+                    2,820 Folders
+                </span>
+
+            </div>
+
+
+            <div class="search-wrapper mt-3">
+
+                <input
+                    type="search"
+                    class="form-control form-control-lg"
+                    placeholder="Search Artist, Song, Remix Service..."
+                    aria-label="Search music library">
+
+            </div>
+
+
+            <div class="hero-actions mt-4">
+
+                <a
+                    href="browse.html"
+                    class="btn btn-warning btn-lg">
+
+                    Explore Library
+
+                </a>
+
+
+                <a
+                    href="#libraries"
+                    class="btn btn-outline-light btn-lg">
+
+                    Featured Libraries
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- FEATURED LIBRARIES -->
+
+<section
+    id="libraries"
+    class="container py-5">
+
+    <h2 class="text-center mb-5">
+
+        Featured Remix Services
+
+    </h2>
+
+
+    <div class="row g-4">
+
+        <!-- ULTIMIX -->
+
+        <div class="col-md-6 col-lg-3">
+
+            <div class="service-card">
+
+                <img
+                    src="assets/images/ultimix.jpg"
+                    alt="Ultimix">
+
+                <div class="p-3">
+
+                    <h4>
+                        Ultimix
+                    </h4>
+
+                    <p>
+                        Professional DJ Remix Service
+                    </p>
+
+                    <a
+                        href="browse.html?service=Ultimix"
+                        class="btn btn-warning w-100">
+
+                        Explore
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FUNKYMIX -->
+
+        <div class="col-md-6 col-lg-3">
+
+            <div class="service-card">
+
+                <img
+                    src="assets/images/funkymix.jpg"
+                    alt="Funkymix">
+
+                <div class="p-3">
+
+                    <h4>
+                        Funkymix
+                    </h4>
+
+                    <p>
+                        Dance &amp; Club Mixes
+                    </p>
+
+                    <a
+                        href="browse.html?service=Funkymix"
+                        class="btn btn-warning w-100">
+
+                        Explore
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- XMIX -->
+
+        <div class="col-md-6 col-lg-3">
+
+            <div class="service-card">
+
+                <img
+                    src="assets/images/Xmix.jpg"
+                    alt="XMix">
+
+                <div class="p-3">
+
+                    <h4>
+                        XMix
+                    </h4>
+
+                    <p>
+                        Professional DJ Remixes
+                    </p>
+
+                    <a
+                        href="browse.html?service=XMix"
+                        class="btn btn-warning w-100">
+
+                        Explore
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ALL REMIX SERVICES -->
+
+        <div class="col-md-6 col-lg-3">
+
+            <div class="service-card">
+
+                <img
+                    src="assets/images/background.jpg"
+                    alt="Remix Services">
+
+                <div class="p-3">
+
+                    <h4>
+                        Remix Services
+                    </h4>
+
+                    <p>
+                        Browse All Remix Services
+                    </p>
+
+                    <a
+                        href="browse.html?service=Remix%20Services"
+                        class="btn btn-warning w-100">
+
+                        Explore
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
 
 </section>
 
-<section class="container mt-5">
 
-<h2 class="mb-4">
+<!-- FOOTER -->
 
-Featured Collections
+<footer class="text-center py-4">
 
-</h2>
+    <p>
+        <strong>
+            TheLiveROOM Vault
+        </strong>
+    </p>
 
-<div class="row">
-
-<div class="col-md-3">
-
-<div class="card vault-card">
-
-<div class="card-body">
-
-<h4>DJ City</h4>
-
-<p>Professional DJ Music</p>
-
-<button class="btn btn-warning w-100">
-
-Browse
-
-</button>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="col-md-3">
-
-<div class="card vault-card">
-
-<div class="card-body">
-
-<h4>Promo Only</h4>
-
-<p>Latest Releases</p>
-
-<button class="btn btn-warning w-100">
-
-Browse
-
-</button>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="col-md-3">
-
-<div class="card vault-card">
-
-<div class="card-body">
-
-<h4>Remix Services</h4>
-
-<p>Premium DJ Remixes</p>
-
-<button class="btn btn-warning w-100">
-
-Browse
-
-</button>
-
-</div>
-
-</div>
-
-</div>
-
-<div class="col-md-3">
-
-<div class="card vault-card">
-
-<div class="card-body">
-
-<h4>Now That's...</h4>
-
-<p>Classic Collections</p>
-
-<button class="btn btn-warning w-100">
-
-Browse
-
-</button>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<footer class="text-center mt-5 p-4">
-
-© 2026 TheLiveROOM Vault
+    <p>
+        Professional DJ Music Library
+    </p>
 
 </footer>
 
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="assets/js/cart.js"></script>
+
+<script src="assets/js/main.js"></script>
 
 </body>
 

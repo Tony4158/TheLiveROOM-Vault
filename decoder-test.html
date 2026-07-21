@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Snap Decoder Test</title>
+
+</head>
+
+<body>
+
+<h2>Snap Decoder Test</h2>
+
+<input
+type="file"
+id="file">
+
+<button onclick="run()">
+
+Decode
+
+</button>
+
+<pre id="output"></pre>
+
+<script src="assets/js/importv2/snapDecoder.js"></script>
+
+<script>
+
+async function run(){
+
+    const file =
+        document
+        .getElementById("file")
+        .files[0];
+
+    if(!file){
+
+        alert("Choose Audio DB.html");
+
+        return;
+
+    }
+
+    const html =
+        await file.text();
+
+    const decoder =
+        new SnapDecoder(html);
+
+    const folders =
+        decoder.getFolderBlocks();
+
+    document
+        .getElementById("output")
+        .textContent =
+        "Folders Found: " +
+        folders.length;
+
+}
+
+</script>
+
+</body>
+
+</html>
